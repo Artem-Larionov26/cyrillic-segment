@@ -1,0 +1,9 @@
+.git
+node_modules
+.env
+.env.*
+manuscripts_before*.sql
+*.dump
+*.backup
+backups
+*.log
