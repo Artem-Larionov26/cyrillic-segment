@@ -1,0 +1,5 @@
+comment = 'Experimental dictionary-based Cyrillic text segmentation'
+default_version = '0.2.0'
+relocatable = false
+schema = 'cyrillic_segment'
+encoding = 'UTF8'

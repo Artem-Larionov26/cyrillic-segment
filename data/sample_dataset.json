@@ -1,0 +1,5 @@
+[
+  {"sample_key":"sample-1","input_text":"немой","gold_tokens":["немой"]},
+  {"sample_key":"sample-2","input_text":"ѣꙗ","gold_tokens":["ѣ","ꙗ"]},
+  {"sample_key":"sample-3","input_text":"онувиделлес","gold_tokens":["он","увидел","лес"]}
+]

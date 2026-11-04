@@ -1,0 +1,18 @@
+node_modules/
+
+# Dependencies
+node_modules/
+
+# Local settings
+.env
+.env.*
+!.env.example
+
+# Database backups
+manuscripts_before*.sql
+*.dump
+*.backup
+backups/
+
+# Local logs
+*.log
