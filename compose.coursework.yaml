@@ -1,0 +1,19 @@
+name: cyrillic-coursework
+services:
+  db:
+    build: .
+    environment:
+      POSTGRES_DB: cyrillic_coursework
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: "${CYRILLIC_COURSEWORK_PASSWORD:-coursework_local}"
+    ports:
+      - "127.0.0.1:${CYRILLIC_COURSEWORK_PORT:-15433}:5432"
+    volumes:
+      - coursework_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "cyrillic_coursework"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  coursework_data:
